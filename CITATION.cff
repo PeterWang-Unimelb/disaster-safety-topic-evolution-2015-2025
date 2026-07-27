@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated manuscript and archived software release."
+title: "Mapping a Decade of Disaster and Safety Research: Reproducibility Materials"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Lijun
+  - family-names: Wang
+    given-names: Qingzheng
+date-released: 2026-07-27
+version: 1.0.0
+repository-code: "https://github.com/PeterWang-Unimelb/disaster-safety-topic-evolution-2015-2025"
+doi: "10.5281/zenodo.21614991"
+url: "https://doi.org/10.5281/zenodo.21614991"
+abstract: "Public statistical-reproducibility materials for a robustness-first topic-model analysis of disaster and safety research, 2015–2025."
+keywords:
+  - bibliometrics
+  - topic modelling
+  - disaster research
+  - safety science
+  - reproducibility

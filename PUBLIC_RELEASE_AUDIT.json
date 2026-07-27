@@ -1,0 +1,23 @@
+{
+  "release_policy": "public-safe statistical reproducibility release",
+  "notebook_outputs_cleared": true,
+  "abstract_text_released": false,
+  "titles_released": false,
+  "doi_fields_released": false,
+  "document_identifiers_released": "OpenAlex IDs only",
+  "m2_rows": 10564,
+  "m4_rows": 10564,
+  "m2_columns": [
+    "embedding_row",
+    "openalex_id",
+    "publication_year",
+    "Raw_Topic",
+    "Final_Topic"
+  ],
+  "m4_columns": [
+    "embedding_row",
+    "openalex_id",
+    "publication_year",
+    "Topic"
+  ]
+}

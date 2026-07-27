@@ -1,0 +1,14 @@
+Mixed-license notice
+
+Copyright (c) 2026 Lijun Liu and Qingzheng Wang
+
+The source code in this repository, including Python scripts and notebook code,
+is licensed under the MIT License. See LICENSE-CODE.
+
+The data tables, validation outputs, reports, documentation, and other
+non-code materials are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0). See LICENSE-DATA.
+
+Third-party bibliographic identifiers remain subject to the terms of their
+respective sources. OpenAlex identifiers are included to support transparent
+retrieval and verification.
